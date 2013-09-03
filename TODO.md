@@ -5,7 +5,7 @@
 * Fix loading of some dynamic symbols (__libc_start_main etc)
 * Fix tab order in GUI
 * Improve lookup (multiple addresses, names, linux-style backtraces)
-* Weak symbols
+* Find middle of strings when doing lookup, not just start
 
 ## Bugs
 * assertion g_utf8_validate for source buffers
