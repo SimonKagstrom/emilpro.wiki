@@ -5,6 +5,7 @@
 * Fix tab order in GUI
 * Improve lookup (multiple addresses, names, linux-style backtraces)
 * Find middle of strings when doing lookup, not just start
+* Correct colors: Theme setting: [stackoverflow answer](http://stackoverflow.com/questions/14887646/can-an-application-override-a-gtk-theme-for-one-property-of-one-widget)
 
 ## Bugs
 * assertion g_utf8_validate for source buffers
