@@ -8,6 +8,7 @@
 * Correct colors: Theme setting: [stackoverflow answer](http://stackoverflow.com/questions/14887646/can-an-application-override-a-gtk-theme-for-one-property-of-one-widget)
 
 ## Bugs
+* Crash with some kernel modules (std::bad_alloc)
 * On PowerPC, almost everything is seen as an address becuase the encoding vector splits 0,(,r2,)
 * assertion g_utf8_validate for source buffers
 * The source line is not always centered in the source view
