@@ -9,11 +9,12 @@
 
 ## Bugs
 * On PowerPC, almost everything is seen as an address becuase the encoding vector splits 0,(,r2,)
-* assertion g_utf8_validate for source buffers
 * The source line is not always centered in the source view
+* Markup in the hexview doesn't always work
 * Some server/client issue with downloading new insns?
 
 ## Done
+* assertion g_utf8_validate for source buffers
 * Dereference symlinks
 * Crash with some kernel modules (std::bad_alloc)
 * Fix loading of files without symbols
