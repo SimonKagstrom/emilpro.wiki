@@ -2,7 +2,6 @@
 * Disallow non-UTF8 text (invalidCharacters unit test)
 * Fix loading of some dynamic symbols (__libc_start_main etc)
 * Fix tab order in GUI
-* Improve lookup (multiple addresses, names, linux-style backtraces)
 * Find middle of strings when doing lookup, not just start
 * Correct colors: Theme setting: [stackoverflow answer](http://stackoverflow.com/questions/14887646/can-an-application-override-a-gtk-theme-for-one-property-of-one-widget)
 * Add button to shift between LE/BE hexdump views
@@ -10,10 +9,11 @@
 ## Bugs
 * On PowerPC, almost everything is seen as an address becuase the encoding vector splits 0,(,r2,)
 * The source line is not always centered in the source view
-* Markup in the hexview doesn't always work
 * Some server/client issue with downloading new insns?
 
 ## Done
+* Markup in the hexview doesn't always work (I think it works now...)
+* Improve lookup (multiple addresses, names, linux-style backtraces)
 * assertion g_utf8_validate for source buffers
 * Dereference symlinks
 * Crash with some kernel modules (std::bad_alloc)
