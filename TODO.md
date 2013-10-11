@@ -6,6 +6,7 @@
 * Correct colors: Theme setting: [stackoverflow answer](http://stackoverflow.com/questions/14887646/can-an-application-override-a-gtk-theme-for-one-property-of-one-widget)
 * Add button to shift between LE/BE hexdump views
 * If multiple symbols have the same address, prefer the one which the user clicked on
+* ARM: hide $a $d etc symbols
 
 ## Bugs
 * The source line is not always centered in the source view
