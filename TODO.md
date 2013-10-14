@@ -7,6 +7,10 @@
 * Add button to shift between LE/BE hexdump views
 * If multiple symbols have the same address, prefer the one which the user clicked on
 * ARM: hide $a $d etc symbols
+* Implement opening of a new file if a file is already open
+* Check that all menu entries do something...
+* Add shortcut to focus instructions/symbols
+* Implement File/open...
 
 ## Bugs
 * The source line is not always centered in the source view
