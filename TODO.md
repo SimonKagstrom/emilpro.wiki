@@ -1,6 +1,5 @@
 * Rich text in info box
 * Disallow non-UTF8 text (invalidCharacters unit test)
-* Fix loading of some dynamic symbols (__libc_start_main etc)
 * Fix tab order in GUI
 * Find middle of strings when doing lookup, not just start
 * Correct colors: Theme setting: [stackoverflow answer](http://stackoverflow.com/questions/14887646/can-an-application-override-a-gtk-theme-for-one-property-of-one-widget)
@@ -25,3 +24,4 @@
 * Crash with some kernel modules (std::bad_alloc)
 * Fix loading of files without symbols
 * Remember window size in the preferences
+* Fix loading of some dynamic symbols (__libc_start_main etc - synthetic symbols)
