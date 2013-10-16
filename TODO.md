@@ -1,21 +1,21 @@
 * Rich text in info box
-* Disallow non-UTF8 text (invalidCharacters unit test)
 * Fix tab order in GUI
-* Find middle of strings when doing lookup, not just start
 * Correct colors: Theme setting: [stackoverflow answer](http://stackoverflow.com/questions/14887646/can-an-application-override-a-gtk-theme-for-one-property-of-one-widget)
 * Add button to shift between LE/BE hexdump views
-* If multiple symbols have the same address, prefer the one which the user clicked on
 * ARM: hide $a $d etc symbols
 * Implement opening of a new file if a file is already open
-* Check that all menu entries do something...
 * Add shortcut to focus instructions/symbols
-* Implement File/open...
-
-## Bugs
 * The source line is not always centered in the source view
+
+## Release critical
+* Disallow non-UTF8 text (invalidCharacters unit test)
+* Find middle of strings when doing lookup, not just start
+* Check that all menu entries do something...
+* Implement File/open...
 * Some server/client issue with downloading new insns?
 
 ## Done
+* If multiple symbols have the same address, prefer the one which the user clicked on
 * Markup in the hexview doesn't always work (I think it works now...)
 * On PowerPC, almost everything is seen as an address becuase the encoding vector splits 0,(,r2,) (Partially)
 * Improve lookup (multiple addresses, names, linux-style backtraces)
