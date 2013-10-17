@@ -13,6 +13,8 @@
 * Check that all menu entries do something...
 * Implement File/open...
 * Some server/client issue with downloading new insns?
+* Close stderr to hide GTK assertion failures... (enable again via an option)
+
 
 ## Done
 * If multiple symbols have the same address, prefer the one which the user clicked on
