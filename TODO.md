@@ -11,12 +11,12 @@
 * Disallow non-UTF8 text (invalidCharacters unit test)
 * Find middle of strings when doing lookup, not just start
 * Check that all menu entries do something...
-* Implement File/open...
 * Some server/client issue with downloading new insns?
 * Close stderr to hide GTK assertion failures... (enable again via an option)
 
 
 ## Done
+* Implement File/open...
 * If multiple symbols have the same address, prefer the one which the user clicked on
 * Markup in the hexview doesn't always work (I think it works now...)
 * On PowerPC, almost everything is seen as an address becuase the encoding vector splits 0,(,r2,) (Partially)
