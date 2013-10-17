@@ -12,6 +12,7 @@
 * Find middle of strings when doing lookup, not just start
 * Check that all menu entries do something...
 * Some server/client issue with downloading new insns?
+* Download and build binutils locally
 
 
 ## Done
