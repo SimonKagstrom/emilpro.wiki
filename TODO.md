@@ -12,10 +12,10 @@
 * Find middle of strings when doing lookup, not just start
 * Check that all menu entries do something...
 * Some server/client issue with downloading new insns?
-* Close stderr to hide GTK assertion failures... (enable again via an option)
 
 
 ## Done
+* Close stderr to hide GTK assertion failures... (enable again via an option)
 * Implement File/open...
 * If multiple symbols have the same address, prefer the one which the user clicked on
 * Markup in the hexview doesn't always work (I think it works now...)
