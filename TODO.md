@@ -12,10 +12,10 @@
 * Find middle of strings when doing lookup, not just start
 * Check that all menu entries do something...
 * Some server/client issue with downloading new insns?
-* Download and build binutils locally
 
 
 ## Done
+* Download and build binutils locally
 * Close stderr to hide GTK assertion failures... (enable again via an option)
 * Implement File/open...
 * If multiple symbols have the same address, prefer the one which the user clicked on
