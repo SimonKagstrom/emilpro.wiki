@@ -1,20 +1,23 @@
+## Release critical
+* Implement statistics from the server (plus send architecture type)
+* Disallow non-UTF8 text (invalidCharacters unit test)
+* Find middle of strings when doing lookup, not just start
+* Check that all menu entries do something...
+
+## GUI
 * Rich text in info box
 * Fix tab order in GUI
 * Correct colors: Theme setting: [stackoverflow answer](http://stackoverflow.com/questions/14887646/can-an-application-override-a-gtk-theme-for-one-property-of-one-widget)
 * Add button to shift between LE/BE hexdump views
-* ARM: hide $a $d etc symbols
-* Implement opening of a new file if a file is already open
 * Add shortcut to focus instructions/symbols
 * The source line is not always centered in the source view
 
-## Release critical
-* Disallow non-UTF8 text (invalidCharacters unit test)
-* Find middle of strings when doing lookup, not just start
-* Check that all menu entries do something...
-* Some server/client issue with downloading new insns?
-
+## Other
+* ARM: hide $a $d etc symbols
+* Some server/client issue with downloading new insns? (Can't reproduce right now)
 
 ## Done
+* Implement opening of a new file if a file is already open
 * Download and build binutils locally
 * Close stderr to hide GTK assertion failures... (enable again via an option)
 * Implement File/open...
