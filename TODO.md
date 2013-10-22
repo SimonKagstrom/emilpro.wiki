@@ -1,7 +1,7 @@
 ## Release critical
 * Implement statistics from the server (plus send architecture type)
 * Disallow non-UTF8 text (invalidCharacters unit test)
-* Check that all menu entries do something...
+* Correct File/Refresh
 
 ## GUI
 * Rich text in info box
@@ -16,6 +16,7 @@
 * Some server/client issue with downloading new insns? (Can't reproduce right now)
 
 ## Done
+* Check that all menu entries do something...
 * Find middle of strings when doing lookup, not just start
 * Implement opening of a new file if a file is already open
 * Download and build binutils locally
