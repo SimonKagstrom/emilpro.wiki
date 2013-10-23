@@ -2,6 +2,7 @@
 * Implement statistics from the server (plus send architecture type)
 * Disallow non-UTF8 text (invalidCharacters unit test)
 * Correct File/Refresh
+* Add opt-out option of statistics
 
 ## GUI
 * Rich text in info box
