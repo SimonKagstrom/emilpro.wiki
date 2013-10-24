@@ -1,5 +1,5 @@
 ## Release critical
-* Implement statistics from the server (plus send architecture type)
+* Correct the emilpro_glade.hh build bug...
 * Disallow non-UTF8 text (invalidCharacters unit test)
 * Correct File/Refresh
 * Add opt-out option of statistics
@@ -13,10 +13,12 @@
 * The source line is not always centered in the source view
 
 ## Other
+* Statistics for instructions
 * ARM: hide $a $d etc symbols
 * Some server/client issue with downloading new insns? (Can't reproduce right now)
 
 ## Done
+* Implement statistics from the server (plus send architecture type)
 * Check that all menu entries do something...
 * Find middle of strings when doing lookup, not just start
 * Implement opening of a new file if a file is already open
