@@ -3,6 +3,8 @@
 * Disallow non-UTF8 text (invalidCharacters unit test)
 * Correct File/Refresh
 * Add opt-out option of statistics
+* Dual symbols in kcov?
+* Strange crash in some derived functions (very big symbol size)
 
 ## GUI
 * Rich text in info box
@@ -13,11 +15,11 @@
 * The source line is not always centered in the source view
 
 ## Other
-* Statistics for instructions
 * ARM: hide $a $d etc symbols
 * Some server/client issue with downloading new insns? (Can't reproduce right now)
 
 ## Done
+* Statistics for instructions
 * Implement statistics from the server (plus send architecture type)
 * Check that all menu entries do something...
 * Find middle of strings when doing lookup, not just start
