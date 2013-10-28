@@ -1,6 +1,4 @@
 ## Release critical
-* Correct the emilpro_glade.hh build bug...
-* Disallow non-UTF8 text (invalidCharacters unit test)
 * Correct File/Refresh
 * Add opt-out option of statistics
 * Dual symbols in kcov?
@@ -19,6 +17,8 @@
 * Some server/client issue with downloading new insns? (Can't reproduce right now)
 
 ## Done
+* Disallow non-UTF8 text (invalidCharacters unit test)
+* Correct the emilpro_glade.hh build bug...
 * Statistics for instructions
 * Implement statistics from the server (plus send architecture type)
 * Check that all menu entries do something...
