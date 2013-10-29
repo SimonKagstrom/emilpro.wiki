@@ -2,13 +2,13 @@
 * Correct File/Refresh
 * Add opt-out option of statistics
 * Dual symbols in kcov?
+* Make ctrl-d focus insns/data
 
 ## GUI
 * Rich text in info box
 * Fix tab order in GUI
 * Correct colors: Theme setting: [stackoverflow answer](http://stackoverflow.com/questions/14887646/can-an-application-override-a-gtk-theme-for-one-property-of-one-widget)
 * Add button to shift between LE/BE hexdump views
-* Add shortcut to focus instructions/symbols
 * The source line is not always centered in the source view
 
 ## Other
