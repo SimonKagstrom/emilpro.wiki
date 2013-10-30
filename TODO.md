@@ -6,6 +6,7 @@
 
 ## GUI
 * Rich text in info box
+* Status bar where things like network activity shows
 * Fix tab order in GUI
 * Correct colors: Theme setting: [stackoverflow answer](http://stackoverflow.com/questions/14887646/can-an-application-override-a-gtk-theme-for-one-property-of-one-widget)
 * Add button to shift between LE/BE hexdump views
