@@ -2,7 +2,6 @@
 * Correct File/Refresh
 * Add opt-out option of statistics
 * Dual symbols in kcov?
-* Make ctrl-d focus insns/data
 
 ## GUI
 * Rich text in info box
@@ -17,6 +16,7 @@
 * Some server/client issue with downloading new insns? (Can't reproduce right now)
 
 ## Done
+* Make ctrl-d focus insns/data
 * Strange crash in some derived functions (very big symbol size)
 * Disallow non-UTF8 text (invalidCharacters unit test)
 * Correct the emilpro_glade.hh build bug...
