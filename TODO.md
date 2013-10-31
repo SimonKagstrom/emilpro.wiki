@@ -13,10 +13,10 @@
 * The source line is not always centered in the source view
 
 ## Other
-* ARM: hide $a $d etc symbols
 * Some server/client issue with downloading new insns? (Can't reproduce right now)
 
 ## Done
+* ARM: hide $a $d etc symbols
 * Make ctrl-d focus insns/data
 * Strange crash in some derived functions (very big symbol size)
 * Disallow non-UTF8 text (invalidCharacters unit test)
