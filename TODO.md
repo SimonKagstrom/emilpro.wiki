@@ -3,6 +3,7 @@
 * Add opt-out option of statistics
 * Dual symbols in kcov?
 * Gui: Add label with current source file in sourceview
+* Disallow non-UTF8 text (invalidCharacters unit test - but now the escaping fails)
 
 ## GUI
 * Rich text in info box
@@ -19,7 +20,6 @@
 * ARM: hide $a $d etc symbols
 * Make ctrl-d focus insns/data
 * Strange crash in some derived functions (very big symbol size)
-* Disallow non-UTF8 text (invalidCharacters unit test)
 * Correct the emilpro_glade.hh build bug...
 * Statistics for instructions
 * Implement statistics from the server (plus send architecture type)
