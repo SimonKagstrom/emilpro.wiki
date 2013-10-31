@@ -2,6 +2,7 @@
 * Correct File/Refresh
 * Add opt-out option of statistics
 * Dual symbols in kcov?
+* Gui: Add label with current source file in sourceview
 
 ## GUI
 * Rich text in info box
