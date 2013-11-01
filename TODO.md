@@ -1,7 +1,6 @@
 ## Release critical
-* Correct File/Refresh
 * Add opt-out option of statistics
-* Gui: Add label with current source file in sourceview
+* Run and check for bugs
 
 ## GUI
 * Rich text in info box
@@ -15,6 +14,8 @@
 * Some server/client issue with downloading new insns? (Can't reproduce right now)
 
 ## Done
+* Gui: Add label with current source file in sourceview
+* Correct File/Refresh
 * Disallow non-UTF8 text (invalidCharacters unit test - but now the escaping fails)
 * Dual symbols in kcov?
 * ARM: hide $a $d etc symbols
