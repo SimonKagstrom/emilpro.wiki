@@ -12,9 +12,9 @@
 * The source line is not always centered in the source view
 
 ## Other
-* Some server/client issue with downloading new insns? (Can't reproduce right now)
 
 ## Done
+* Some server/client issue with downloading new insns? (Can't reproduce right now)
 * Gui: Add label with current source file in sourceview
 * Correct File/Refresh
 * Disallow non-UTF8 text (invalidCharacters unit test - but now the escaping fails)
