@@ -1,9 +1,7 @@
 ## Release critical
 * Correct File/Refresh
 * Add opt-out option of statistics
-* Dual symbols in kcov?
 * Gui: Add label with current source file in sourceview
-* Disallow non-UTF8 text (invalidCharacters unit test - but now the escaping fails)
 
 ## GUI
 * Rich text in info box
@@ -17,6 +15,8 @@
 * Some server/client issue with downloading new insns? (Can't reproduce right now)
 
 ## Done
+* Disallow non-UTF8 text (invalidCharacters unit test - but now the escaping fails)
+* Dual symbols in kcov?
 * ARM: hide $a $d etc symbols
 * Make ctrl-d focus insns/data
 * Strange crash in some derived functions (very big symbol size)
