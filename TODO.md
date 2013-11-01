@@ -1,5 +1,6 @@
 ## Release critical
 * Add opt-out option of statistics
+* Proper argv handling
 * Run and check for bugs
 
 ## GUI
