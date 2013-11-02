@@ -1,5 +1,4 @@
 ## Release critical
-* Add opt-out option of statistics
 * Run and check for bugs
 
 ## GUI
@@ -11,8 +10,10 @@
 * The source line is not always centered in the source view
 
 ## Other
+* Implement debug logging
 
 ## Done
+* Add opt-out option of statistics
 * Proper argv handling
 * Some server/client issue with downloading new insns? (Can't reproduce right now)
 * Gui: Add label with current source file in sourceview
