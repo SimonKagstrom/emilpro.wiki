@@ -1,6 +1,5 @@
 ## Release critical
 * Add opt-out option of statistics
-* Proper argv handling
 * Run and check for bugs
 
 ## GUI
@@ -14,6 +13,7 @@
 ## Other
 
 ## Done
+* Proper argv handling
 * Some server/client issue with downloading new insns? (Can't reproduce right now)
 * Gui: Add label with current source file in sourceview
 * Correct File/Refresh
