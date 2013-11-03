@@ -1,5 +1,6 @@
 ## Release critical
 * Run and check for bugs
+* Implement follow-branch-within-symbol
 
 ## GUI
 * Rich text in info box
