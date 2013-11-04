@@ -1,7 +1,8 @@
 ## Release critical
 * Run and check for bugs
-* Edit README.md to describe how to build, what it is etc
 * Implement follow-branch-within-symbol
+* Edit README.md to describe how to build, what it is etc
+* Make webpage nicer (smaller screenshot) and link to download + statistics page
 
 ## GUI
 * Rich text in info box
