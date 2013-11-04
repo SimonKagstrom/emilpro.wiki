@@ -1,5 +1,6 @@
 ## Release critical
 * Run and check for bugs
+* Edit README.md to describe how to build, what it is etc
 * Implement follow-branch-within-symbol
 
 ## GUI
