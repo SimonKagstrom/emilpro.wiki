@@ -1,7 +1,7 @@
 ## Release critical
 * Run and check for bugs
 * Make webpage nicer (smaller screenshot) and link to download + statistics page
-* Correct hexview::maybeUpdateData unit test
+* Fix hexview/insn encoding padding on corner cases
 
 ## GUI
 * Rich text in info box
