@@ -1,7 +1,6 @@
 ## Release critical
 * Run and check for bugs
 * Make webpage nicer (smaller screenshot) and link to download + statistics page
-* Fix hexview/insn encoding padding on corner cases
 
 ## GUI
 * Rich text in info box
@@ -15,6 +14,7 @@
 * Implement debug logging
 
 ## Done
+* Fix hexview/insn encoding padding on corner cases
 * Edit README.md to describe how to build, what it is etc
 * Implement follow-branch-within-symbol
 * Add opt-out option of statistics
