@@ -2,6 +2,7 @@
 * Run and check for bugs
 * Make webpage nicer (smaller screenshot) and link to download + statistics page
 * Remove printout of "got remote insn"
+* Provide disassembly hooks for AVR, SPARC, m68k, z80, yada yada in bfd-disassembly.cpp
 
 ## GUI
 * Rich text in info box
