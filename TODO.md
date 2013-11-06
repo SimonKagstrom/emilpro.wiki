@@ -1,6 +1,7 @@
 ## Release critical
 * Run and check for bugs
 * Make webpage nicer (smaller screenshot) and link to download + statistics page
+* Remove printout of "got remote insn"
 
 ## GUI
 * Rich text in info box
