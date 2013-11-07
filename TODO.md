@@ -2,7 +2,7 @@
 * Run and check for bugs
 * Make webpage nicer (smaller screenshot) and link to download + statistics page
 * Remove printout of "got remote insn"
-* Provide disassembly hooks for AVR, SPARC, m68k, z80, yada yada in bfd-disassembly.cpp
+* HTML generator miscounts mips insns for some reason
 
 ## GUI
 * Rich text in info box
@@ -16,6 +16,7 @@
 * Implement debug logging
 
 ## Done
+* Provide disassembly hooks for AVR, SPARC, m68k, z80, yada yada in bfd-disassembly.cpp
 * Fix hexview/insn encoding padding on corner cases
 * Edit README.md to describe how to build, what it is etc
 * Implement follow-branch-within-symbol
