@@ -3,6 +3,7 @@
 * Make webpage nicer (smaller screenshot) and link to download + statistics page
 * Remove printout of "got remote insn"
 * HTML generator miscounts mips insns for some reason
+* Correct right arrow at in up
 
 ## GUI
 * Rich text in info box
