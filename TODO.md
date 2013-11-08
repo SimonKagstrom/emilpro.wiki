@@ -1,9 +1,9 @@
 ## Release critical
 * Run and check for bugs
-* Make webpage nicer (smaller screenshot) and link to download + statistics page
+* Download link on the web page
+* List of things to help with on the web page
 * HTML generator miscounts mips insns for some reason
 * Remember size of instruction window in prefs
-* Correct right arrow at in up
 
 ## GUI
 * Rich text in info box
@@ -17,6 +17,7 @@
 * Implement debug logging
 
 ## Done
+* Correct right arrow at in up
 * Make source view expand and encoding fixed-sized
 * Remove printout of "got remote insn"
 * Provide disassembly hooks for AVR, SPARC, m68k, z80, yada yada in bfd-disassembly.cpp
