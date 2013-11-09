@@ -3,6 +3,7 @@
 * Download link on the web page
 * List of things to help with on the web page
 * HTML generator miscounts mips insns for some reason
+* Report errors with printf
 * Remember size of instruction window in prefs
 
 ## GUI
