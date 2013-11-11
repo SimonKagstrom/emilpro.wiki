@@ -12,6 +12,8 @@
 * Add button to shift between LE/BE hexdump views
 * The source line is not always centered in the source view
 
-## Other
-* HTML generator miscounts mips insns for some reason
+## Infrastructure
 * Implement debug logging
+
+## Server
+* HTML generator miscounts mips insns for some reason
