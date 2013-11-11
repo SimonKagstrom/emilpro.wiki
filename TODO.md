@@ -1,12 +1,11 @@
 ## Release critical
 * Run and check for bugs
 * Download link on the web page
-* List of things to help with on the web page
-* HTML generator miscounts mips insns for some reason
 * Report errors with printf
-* Remember size of instruction window in prefs
+* Make src pane fixed size
 
 ## GUI
+* Remember size of instruction window in prefs
 * Rich text in info box
 * Status bar where things like network activity shows
 * Fix tab order in GUI
@@ -15,9 +14,11 @@
 * The source line is not always centered in the source view
 
 ## Other
+* HTML generator miscounts mips insns for some reason
 * Implement debug logging
 
 ## Done
+* List of things to help with on the web page
 * Correct right arrow at in up
 * Make source view expand and encoding fixed-sized
 * Remove printout of "got remote insn"
