@@ -11,9 +11,12 @@
 * Correct colors: Theme setting: [stackoverflow answer](http://stackoverflow.com/questions/14887646/can-an-application-override-a-gtk-theme-for-one-property-of-one-widget)
 * Add button to shift between LE/BE hexdump views
 * The source line is not always centered in the source view
+* Highlight stuff by regexp like in dissy
 
 ## Infrastructure
 * Implement debug logging
+* Register representation
+* Heuristics for crash dumps (pasting into the location bar)
 
 ## Server
 * Nicer statistics generation (CSS)
