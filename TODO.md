@@ -20,3 +20,4 @@
 
 ## Server
 * Nicer statistics generation (CSS)
+* Verify all XML and warn about broken XML
