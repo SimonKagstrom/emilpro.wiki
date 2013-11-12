@@ -16,4 +16,4 @@
 * Implement debug logging
 
 ## Server
-* HTML generator miscounts mips insns for some reason
+* Nicer statistics generation (CSS)
