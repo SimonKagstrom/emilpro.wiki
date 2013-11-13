@@ -2,6 +2,8 @@
 * Run and check for bugs
 * Download link on the web page
 * Make src pane fixed size
+* Update README.md to describe dependencies to packages
+* Build everything from clean state
 
 ## GUI
 * Remember size of instruction window in prefs
