@@ -3,7 +3,6 @@
 * Download link on the web page
 * Make src pane fixed size
 * Update README.md to describe dependencies to packages and install
-* Correct ARM mnemonic detection (single character now!)
 * Build everything from clean state
 
 ## GUI
@@ -20,6 +19,7 @@
 * Implement debug logging
 * Register representation
 * Heuristics for crash dumps (pasting into the location bar)
+* Reverse symbol references (call-outs from a function)
 
 ## Server
 * Nicer statistics generation (CSS)
