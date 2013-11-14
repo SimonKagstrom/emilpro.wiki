@@ -7,6 +7,7 @@
 * Source view loses highlighting after first display in a file
 
 ## GUI
+* When refreshing, source files are not updated
 * Remember size of instruction window in prefs
 * Rich text in info box
 * Status bar where things like network activity shows
