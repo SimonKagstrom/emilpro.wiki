@@ -1,7 +1,6 @@
 ## Release critical
 * Run and check for bugs
 * Download link on the web page
-* Make src pane fixed size
 * Update README.md to describe dependencies to packages and install
 * Build everything from clean state
 * Source view loses highlighting after first display in a file
