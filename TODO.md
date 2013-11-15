@@ -2,10 +2,10 @@
 * Run and check for bugs
 * Download link on the web page
 * Update README.md to describe dependencies to packages and install
-* Build everything from clean state
 * Source view loses highlighting after first display in a file
 
 ## GUI
+* Mangle names with @plt after
 * When refreshing, source files are not updated
 * Remember size of instruction window in prefs
 * Rich text in info box
