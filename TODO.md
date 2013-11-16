@@ -1,7 +1,6 @@
 ## Release critical
 * Run and check for bugs
 * Download link on the web page
-* Update README.md to describe dependencies to packages and install
 
 ## GUI
 * Source view loses highlighting after first display in a file
@@ -14,12 +13,14 @@
 * Add button to shift between LE/BE hexdump views
 * The source line is not always centered in the source view
 * Highlight stuff by regexp like in dissy
+* Some race while disassembling in the background?
 
 ## Infrastructure
 * Implement debug logging
 * Register representation
 * Heuristics for crash dumps (pasting into the location bar)
 * Reverse symbol references (call-outs from a function)
+* Enable basic block handling
 
 ## Server
 * Nicer statistics generation (CSS)
