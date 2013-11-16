@@ -2,11 +2,10 @@
 * Run and check for bugs
 * Download link on the web page
 * Update README.md to describe dependencies to packages and install
-* Source view loses highlighting after first display in a file
 
 ## GUI
+* Source view loses highlighting after first display in a file
 * Mangle names with @plt after
-* When refreshing, source files are not updated
 * Remember size of instruction window in prefs
 * Rich text in info box
 * Status bar where things like network activity shows
