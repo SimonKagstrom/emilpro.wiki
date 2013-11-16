@@ -1,6 +1,7 @@
 ## Release critical
 * Run and check for bugs
 * Download link on the web page
+* Some race while disassembling in the background?
 
 ## GUI
 * Source view loses highlighting after first display in a file
@@ -13,7 +14,6 @@
 * Add button to shift between LE/BE hexdump views
 * The source line is not always centered in the source view
 * Highlight stuff by regexp like in dissy
-* Some race while disassembling in the background?
 
 ## Infrastructure
 * Implement debug logging
