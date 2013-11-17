@@ -10,6 +10,7 @@
 * Status bar where things like network activity shows
 * Fix tab order in GUI
 * Correct colors: Theme setting: [stackoverflow answer](http://stackoverflow.com/questions/14887646/can-an-application-override-a-gtk-theme-for-one-property-of-one-widget)
+* Make lines solid (not dashed which is caused by some pixel distance in the GTK treeview lines)
 * Add button to shift between LE/BE hexdump views
 * The source line is not always centered in the source view
 * Highlight stuff by regexp like in dissy
@@ -24,3 +25,4 @@
 ## Server
 * Nicer statistics generation (CSS)
 * Verify all XML and warn about broken XML
+* Still something strange with how MIPS timestamps are handled
