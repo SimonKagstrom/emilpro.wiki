@@ -1,7 +1,6 @@
 ## Release critical
 * Run and check for bugs
 * Download link on the web page
-* Some race while disassembling in the background?
 
 ## GUI
 * Source view loses highlighting after first display in a file
