@@ -14,6 +14,7 @@
 * Add button to shift between LE/BE hexdump views
 * The source line is not always centered in the source view
 * Highlight stuff by regexp like in dissy
+* Color symbols by type
 
 ## Infrastructure
 * Implement debug logging
