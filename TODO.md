@@ -23,3 +23,7 @@
 * Nicer statistics generation (CSS)
 * Verify all XML and warn about broken XML
 * Still something strange with how MIPS timestamps are handled
+
+## Low prio
+* Binutils handles most architectures, but not all. Adding support for these requires registering another disassembler implementation.
+* Thus: Add support for 6502 disassembly.
