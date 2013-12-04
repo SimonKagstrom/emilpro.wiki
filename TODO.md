@@ -1,4 +1,7 @@
-## GUI
+## Qt GUI
+* Implement (due to bugs/limitations in the GTK version)
+
+## GTK GUI
 * Source view loses highlighting after first display in a file
 * Mangle names with @plt after
 * Remember size of instruction window in prefs
@@ -13,6 +16,7 @@
 * Color symbols by type
 
 ## Infrastructure
+* Add way of passing in base addresses to start the code on
 * Implement debug logging
 * Register representation
 * Heuristics for crash dumps (pasting into the location bar)
