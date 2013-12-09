@@ -1,16 +1,19 @@
 ## Qt GUI
 * Implement (due to bugs/limitations in the GTK version)
 
-## GTK GUI
-* Source view loses highlighting after first display in a file
+## GUI general
+* Search and find patterns in the hexview
+* Add button to shift between LE/BE hexdump views
 * Mangle names with @plt after
 * Remember size of instruction window in prefs
+
+## GTK GUI
+* Source view loses highlighting after first display in a file
 * Rich text in info box
 * Status bar where things like network activity shows
 * Fix tab order in GUI
 * Correct colors: Theme setting: [stackoverflow answer](http://stackoverflow.com/questions/14887646/can-an-application-override-a-gtk-theme-for-one-property-of-one-widget)
 * Make lines solid (not dashed which is caused by some pixel distance in the GTK treeview lines)
-* Add button to shift between LE/BE hexdump views
 * The source line is not always centered in the source view
 * Highlight stuff by regexp like in dissy
 * Color symbols by type
