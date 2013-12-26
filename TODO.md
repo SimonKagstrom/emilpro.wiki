@@ -4,7 +4,6 @@
 * Set column sizes statically
 * Add target column data for instructions
 * Implement jump arrow display
-* Fill in symbol references
 * Add lookup history
 * Correct update-source-view-on-select-next-instruction
 * Implement instruction info view/edit
