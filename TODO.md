@@ -1,13 +1,11 @@
 ## Qt GUI
 * Implement (due to bugs/limitations in the GTK version)
-* Center source view around line
 * Set column sizes statically
-* Add target column data for instructions
 * Implement jump arrow display
-* Add lookup history
-* Correct update-source-view-on-select-next-instruction
 * Implement instruction info view/edit
 * Implement handling of the lookup bar
+* Implement interactive search-for-symbol-name/address
+* Mangle names
 * All the menus...
 
 ## GUI general
