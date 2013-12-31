@@ -1,9 +1,9 @@
 ## Qt GUI
 * Implement (due to bugs/limitations in the GTK version)
 * Set column sizes statically
-* Correct headers for instructions
-* Implement instruction info view/edit
+* Implement instruction info editing
 * Implement handling of the lookup bar
+* Follow jump-within-functions on activation
 * Implement interactive search-for-symbol-name/address
 * Mangle names
 * All the menus...
