@@ -6,6 +6,7 @@
 * Follow jump-within-functions on activation
 * Implement interactive search-for-symbol-name/address
 * Mangle names
+* Instruction encoding display
 * All the menus...
 
 ## GUI general
