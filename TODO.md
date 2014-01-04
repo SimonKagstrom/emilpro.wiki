@@ -1,16 +1,14 @@
 ## Qt GUI
-* Implement (due to bugs/limitations in the GTK version)
 * Set column sizes statically
-* Implement instruction info editing
 * Implement handling of the lookup bar
 * Follow jump-within-functions on activation
 * Implement interactive search-for-symbol-name/address
+* Thread startup so that large programs won't hang
 * Mangle names
 * Instruction encoding display
 * All the menus...
 
 ## GUI general
-* Split out findBestSymbol from GTK implementation
 * Search and find patterns in the hexview
 * Add button to shift between LE/BE hexdump views
 * Mangle names with @plt after
