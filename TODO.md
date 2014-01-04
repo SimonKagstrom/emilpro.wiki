@@ -1,11 +1,11 @@
 ## Qt GUI
 * Set column sizes statically
 * Implement handling of the lookup bar
+* Move out init from constructor
 * Follow jump-within-functions on activation
 * Implement interactive search-for-symbol-name/address
 * Thread startup so that large programs won't hang
 * Mangle names
-* Instruction encoding display
 * All the menus...
 
 ## GUI general
@@ -14,16 +14,16 @@
 * Mangle names with @plt after
 * Remember size of instruction window in prefs
 * Highlight stuff by regexp like in dissy
+* Color symbols by type
 
 ## GTK GUI
-* Source view loses highlighting after first display in a file
 * Rich text in info box
+* Source view loses highlighting after first display in a file
 * Status bar where things like network activity shows
 * Fix tab order in GUI
 * Correct colors: Theme setting: [stackoverflow answer](http://stackoverflow.com/questions/14887646/can-an-application-override-a-gtk-theme-for-one-property-of-one-widget)
 * Make lines solid (not dashed which is caused by some pixel distance in the GTK treeview lines)
 * The source line is not always centered in the source view
-* Color symbols by type
 
 ## Infrastructure
 * Add way of passing in base addresses to start the code on
@@ -32,6 +32,7 @@
 * Heuristics for crash dumps (pasting into the location bar)
 * Reverse symbol references (call-outs from a function)
 * Enable basic block handling
+* Correct mangling/unmangling for libxml
 
 ## Server
 * Nicer statistics generation (CSS)
