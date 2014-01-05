@@ -1,10 +1,8 @@
 ## Qt GUI
 * Set column sizes statically
 * Implement handling of the lookup bar
-* Move out init from constructor
 * Follow jump-within-functions on activation
 * Implement interactive search-for-symbol-name/address
-* Thread startup so that large programs won't hang
 * Mangle names
 * All the menus...
 
