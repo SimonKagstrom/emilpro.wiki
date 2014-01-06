@@ -1,5 +1,6 @@
 ## Qt GUI
 * Set column sizes statically
+* Merge infobox into instruction tab
 * Implement handling of the lookup bar
 * Follow jump-within-functions on activation
 * Implement interactive search-for-symbol-name/address
