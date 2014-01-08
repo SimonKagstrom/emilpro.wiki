@@ -3,7 +3,12 @@
 * Implement handling of the lookup bar
 * Follow jump-within-functions on activation
 * Implement interactive search-for-symbol-name/address
-* All the menus...
+* File/Refresh
+* File/Open
+* File/Quit
+* View/Toggle data instructions
+* View/AT&T syntax
+* Help/About
 
 ## GUI general
 * Search and find patterns in the hexview
