@@ -4,12 +4,14 @@
 * Follow jump-within-functions on activation
 * Implement interactive search-for-symbol-name/address
 * Correct scrolling for the hex data view
+* Refresh current instruction list on File/Refresh
+* Remember current symbol on File/Refresh
+* Remember current instruction on File/Refresh
 * Save preferences on quit
 * File/Refresh
 * File/Open
 * File/Quit
 * View/Toggle data instructions
-* View/AT&T syntax
 * Help/About
 
 ## GUI general
