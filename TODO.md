@@ -4,6 +4,7 @@
 * Follow jump-within-functions on activation
 * Implement interactive search-for-symbol-name/address
 * Correct scrolling for the hex data view
+* Save preferences on quit
 * File/Refresh
 * File/Open
 * File/Quit
