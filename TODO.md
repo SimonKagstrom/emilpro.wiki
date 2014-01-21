@@ -15,7 +15,7 @@
 * Help/About
 
 ## GUI general
-* Search and find patterns in the hexview
+* Search and find patterns in the hexview (and instructions for that matter)
 * Add button to shift between LE/BE hexdump views
 * Mangle names with @plt after
 * Remember size of instruction window in prefs
