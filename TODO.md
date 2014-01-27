@@ -14,7 +14,11 @@
 * View/Toggle data instructions
 * Help/About
 
+## Release critical
+* gtk gui (or server?): Scrub away HTML from instruction info
+
 ## GUI general
+* Center view on symbol when entered in location bar
 * Search and find patterns in the hexview (and instructions for that matter)
 * Add button to shift between LE/BE hexdump views
 * Mangle names with @plt after
