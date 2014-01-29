@@ -3,7 +3,6 @@
 * Implement handling of the lookup bar
 * Follow jump-within-functions on activation
 * Implement interactive search-for-symbol-name/address
-* Correct scrolling for the hex data view
 * Refresh current instruction list on File/Refresh
 * Remember current symbol on File/Refresh
 * Remember current instruction on File/Refresh
