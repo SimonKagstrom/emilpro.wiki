@@ -1,6 +1,5 @@
 ## Qt GUI
 * Set column sizes statically
-* Implement handling of the lookup bar
 * Follow jump-within-functions on activation
 * Implement interactive search-for-symbol-name/address
 * Refresh current instruction list on File/Refresh
@@ -11,10 +10,10 @@
 * File/Open
 * File/Quit
 * View/Toggle data instructions
-* Help/About
 
 ## Release critical
 * gtk gui (or server?): Scrub away HTML from instruction info
+* Correct getSection implementation
 
 ## GUI general
 * Center view on symbol when entered in location bar
