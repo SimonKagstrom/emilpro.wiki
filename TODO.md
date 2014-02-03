@@ -40,7 +40,6 @@
 * Heuristics for crash dumps (pasting into the location bar)
 * Reverse symbol references (call-outs from a function)
 * Enable basic block handling
-* Correct mangling/unmangling for libxml
 
 ## Server
 * Nicer statistics generation (CSS)
