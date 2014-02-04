@@ -12,7 +12,6 @@
 * View/Toggle data instructions
 
 ## Release critical
-* gtk gui (or server?): Scrub away HTML from instruction info
 * Correct getSection implementation
 
 ## GUI general
