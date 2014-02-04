@@ -1,6 +1,5 @@
 ## Qt GUI
 * Set column sizes statically
-* Follow jump-within-functions on activation
 * Implement interactive search-for-symbol-name/address
 * Refresh current instruction list on File/Refresh
 * Remember current symbol on File/Refresh
