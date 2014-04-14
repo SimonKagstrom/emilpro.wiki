@@ -40,6 +40,7 @@
 * Heuristics for crash dumps (pasting into the location bar)
 * Reverse symbol references (call-outs from a function)
 * Enable basic block handling
+* Make InstructionList_t into a vector instead
 
 ## Server
 * Nicer statistics generation (CSS)
