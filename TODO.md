@@ -32,6 +32,7 @@
 * The source line is not always centered in the source view
 
 ## Infrastructure
+* Correct loading of EXE files without symbols
 * Add way of passing in base addresses to start the code on
 * Implement debug logging
 * Mark relocations
