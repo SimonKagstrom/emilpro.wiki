@@ -7,7 +7,6 @@
 * Save preferences on quit
 * File/Refresh
 * File/Open
-* File/Quit
 * View/Toggle data instructions
 
 ## Release critical
