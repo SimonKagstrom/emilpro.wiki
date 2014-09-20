@@ -1,9 +1,9 @@
 ## Qt GUI
 * Set column sizes statically
-* Implement interactive search-for-symbol-name/address
 * Refresh current instruction list on File/Refresh
 * Remember current symbol on File/Refresh
 * Remember current instruction on File/Refresh
+* Implement colorize-last-visited-insns
 * File/Refresh
 * File/Open
 * View/Toggle data instructions
