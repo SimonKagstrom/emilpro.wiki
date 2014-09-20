@@ -4,7 +4,6 @@
 * Refresh current instruction list on File/Refresh
 * Remember current symbol on File/Refresh
 * Remember current instruction on File/Refresh
-* Save preferences on quit
 * File/Refresh
 * File/Open
 * View/Toggle data instructions
