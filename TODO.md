@@ -4,6 +4,7 @@
 * Remember current symbol on File/Refresh
 * Remember current instruction on File/Refresh
 * Implement colorize-last-visited-insns
+* Select history entry on double click in history view
 * File/Refresh
 * File/Open
 * View/Toggle data instructions
