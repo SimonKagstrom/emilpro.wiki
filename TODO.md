@@ -5,12 +5,11 @@
 * Remember current instruction on File/Refresh
 * Implement colorize-last-visited-insns
 * Select history entry on double click in history view
-* File/Refresh
-* File/Open
 * View/Toggle data instructions
 
 ## Release critical
 * Correct getSection implementation
+* Handling of stripped files - no symbols
 
 ## GUI general
 * Center view on symbol when entered in location bar
