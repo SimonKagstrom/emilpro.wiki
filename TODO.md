@@ -9,7 +9,6 @@
 
 ## Release critical
 * Correct getSection implementation
-* Handling of stripped files - no symbols
 
 ## GUI general
 * Center view on symbol when entered in location bar
