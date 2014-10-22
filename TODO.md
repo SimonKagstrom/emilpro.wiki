@@ -6,6 +6,7 @@
 * Implement colorize-last-visited-insns
 * Select history entry on double click in history view
 * View/Toggle data instructions
+* Fix interactive search to look in multiple columns
 
 ## Release critical
 * Correct getSection implementation
