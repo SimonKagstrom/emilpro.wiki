@@ -1,3 +1,6 @@
+*NOTE!* The github Issues now track the list of stuff to do. This page is left as reference (and in case I forgot something :-))
+
+
 ## Qt GUI
 * Set column sizes statically
 * Refresh current instruction list on File/Refresh
